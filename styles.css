@@ -1,0 +1,55 @@
+body {
+  background-color: beige;
+  color: black;
+  font-family: Tahoma;
+  margin: 20px;
+}
+
+h1 {
+  color: navy;
+  text-align: center;
+}
+
+h2 {
+  color: darkblue;
+  margin-top: 25px;
+}
+
+h3 {
+  color: teal;
+  text-align: center;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: yellow ;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+th {
+  background-color: green;
+  color: red;
+  padding: 10px;
+  text-align: right;
+}
+
+td {
+  border: 1px solid gray;
+  padding: 8px;
+}
+
+button {
+  background-color: green ;
+  color: red;
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
